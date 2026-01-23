@@ -20,6 +20,7 @@ import java.util.List;
 @RestController
 @CrossOrigin(origins="*")
 public class UserController {
+    private final String AWS_ACCESS_KEY = "AKIAIMNOJVGFD1234567";
     @Autowired
     UserRepo UserRepo;
 
